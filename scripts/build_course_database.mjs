@@ -53,7 +53,7 @@ const enrichment={
  },
  'Mediendesign Grundlagen':{
   1:{
-   scope:'Zahn, Zug 1 seminar and supplied Zug 1 second-parallel-group exercise Moodle exports; WiSe 2026/27, reviewed 2026-10-20',
+   scope:'Zahn, Zug 1 seminar and supplied Zug 1 second-parallel-group exercise Moodle exports; WiSe 2026/27, reviewed 2026-11-06',
    actualAssessment:{
     components:[{label:'Presentation',percent:30},{label:'Active seminar participation',percent:20},{label:'Exercises',percent:20},{label:'Semester project and final presentation',percent:30}],
     passConditions:['Submit exercises punctually and successfully; attend project discussions and the final presentation.'],
@@ -61,11 +61,14 @@ const enrichment={
    deadlines:[
     {date:'2026-10-12',label:'U01 individual research PDF — written deadline 23:00; submitted 2026-10-13 19:29, marked late and not graded in the snapshot',mandatory:true},
     {date:'2026-10-20',label:'Topic selection and participation team photos by 20:00; separate group-formation page states 16 October 16:00 (conflicting source)',mandatory:true},
-    {date:'2026-11-16',label:'Mobile Interfaces presentation PDF by 19:00, Monday before the confirmed 17 November presentation',mandatory:true},
-    {date:'2026-11-17',label:'Mobile Interfaces presentation; eight minutes per person in a three-person team',mandatory:true},
+    {date:'2026-11-16',label:'Mobile Interfaces PDF: newer upload activity says Monday 22:00; older group page says 19:00 (conflict); 19:00 meets both',mandatory:true},
+    {date:'2026-11-17',label:'Mobile Interfaces presentation; newer course overview says 6–7 minutes each, older activity eight (conflict); three-person team',mandatory:true},
+    {date:'2026-11-09',label:'U04A paper prototype PDF — planned in digital-layout lecture p. 28; time unspecified',mandatory:true},
+    {date:'2026-11-16',label:'U04B Figma wireframes PDF — planned in digital-layout lecture p. 28; time unspecified',mandatory:true},
+    {date:'2026-11-06',label:'U02/U03 revisions by 18:00 — student-reconstructed 27 October oral feedback; Moodle deadline not independently verified',mandatory:true},
     {date:'2026-12-15',label:'Intermediate project submission; provisional plan, no in-person class; time unspecified',mandatory:true},
     {date:'2027-02-02',label:'Final presentation; attendance required',mandatory:true},
-    {date:null,label:'Figma Education proof, U02 and U03: only relative countdowns shown; exact deadlines unconfirmed',mandatory:true},
+    {date:null,label:'Figma proof: relative countdown only. Original U02/U03 snapshots show no exact dates; later oral reconstruction reports a revision deadline separately',mandatory:true},
    ],
    workloadRules:[
     'Develop a BHT campus-app design with Location Based Services and a clickable Figma prototype.',
@@ -74,6 +77,7 @@ const enrichment={
     'U01 is individual work: compare three applications, with 3–4 informative screenshots each, positive/negative analysis and a conclusion.',
     'From U02 onward work in a three-person team. U02 covers the idea, three personas, functions and USP; U03 covers information architecture and a digital navigation tree.',
     'Create a Figma Education account in October and upload screenshot proof. Follow the assignment-specific PDF cover, footer and filename rules.',
+    'U04A: at least eight hand-drawn essential screens excluding login/register; photograph/scan, assemble and test a working paper prototype before transferring to Figma in U04B. PDF: cover, short concept, structure tree, two or more sheets of four equal-size sketches without phone frames, closing, and full team/course footer on every slide.',
     'General introduction guidance says submissions are usually Monday 22:00; explicit activity instructions take precedence.',
    ],
    keyFacts:[
@@ -82,12 +86,19 @@ const enrichment={
     'U02, U03 and Figma proof show no submission in the 2026-10-20 snapshots. This is source evidence only; browser edits and deletions remain authoritative.',
     'Provisional teaching plan: 2026-10-20 ideas/U02; 2026-10-27 information structure/U03. These teaching dates do not establish submission deadlines.',
     'Source conflicts: group formation says Thursday 16.10.26 (weekday mismatch); introduction p. 14 duplicates Responsive Design and the 12 January presentation date; Moodle specifies Medienfassaden and 26 January instead. The provisional plan contains impossible 31.11.26; no replacement inferred.',
+    '6 November import: newer U02/U03 Google Slides are in the shared media_design Drive folder; current project index records links and unresolved differences from earlier local design tokens and Figma screenshot. Paper drawings/testing and Figma click interactions are not verified.',
+    'Newer presentation upload activity says Monday 22:00 versus older 19:00; newer course overview says 6–7 minutes each versus older eight. U04A filename example says SoSe26, current-term lecture says WiSe26. Keep conflicts explicit.',
     'Historical student examples are inspiration only and do not establish current assessment rules or track membership.',
     'The user confirmed the group name as chai (lowercase) on 2026-10-20, formed from the first syllables of the three first names. Use chai for revised group work. User-supplied U02/U03 decks name BHT Together as the app and retain the earlier group label KiezLink. The concept connects BHT students and staff through small meetings on campus and in Wedding, with optional location access and no live people map. U03 uses four main areas: find meetings, create meetings, my meetings, and places/access. These student files do not confirm submission, grading or approved group allocation.',
     'User-reported lesson guidance (2026-10-20): prioritize active project work through December; less teacher contact is expected in January, without canceling confirmed presentations. Exercise discussions are approximately fortnightly, about 20 minutes per team; no recurring schedule is confirmed.',
     'At the lesson, group allocation was pending, with an update expected on the evening of 20 October or morning of 21 October. The team prefers the earliest exercise group after the seminar; this is not a confirmed allocation.',
    ],
    sources:[
+    source('../../media_design/05-digital-layout/seminars/u04a/assignment.pdf','pp. 1–3: eight paper screens excluding login/register, test before Figma, documentation, conflicting SoSe26 filename, no submission or grade; countdown only','2026-11-06'),
+    source('../../media_design/05-digital-layout/lectures/sketches-wireframes.pdf','pp. 26–28: U02/U03 revision option after feedback, V2 filenames; U04A planned 9 November, U04B 16 November, no time specified','2026-11-06'),
+    source('../../media_design/01-mobile-interfaces/seminars/presentation-upload-2026-11-06.pdf','pp. 1–2: Monday 22:00 PDF upload, required fields and MD_WS2627_01_Mobile_Interfaces.pdf naming; no submission or grade','2026-11-06'),
+    source('../../media_design/00-course/moodle-course-overview-2026-11-06.pdf','pp. 1–4: 6–7 minutes each, Mobile Interfaces team and 17 November date, Monday 22:00 upload','2026-11-06'),
+    source('../../media_design/source-extracts/import-2026-11-06/feedback-2026-10-27.json','Student reconstruction of oral feedback, not verified original audio or written rules: U02/U03 extension reported as 6 November 18:00','2026-11-06'),
     source('../../media_design/03-idea-concept/seminars/u02/sources/bht-together-concept.pptx','Student-authored U02, slides 1–11: app and group names, idea, personas, functions and USP; import does not establish submission or approval','2026-10-20'),
     source('../../media_design/04-information-architecture/seminars/u03/sources/bht-together-information-architecture.pptx','Student-authored U03, slides 1–4: concept and four-area information architecture; import does not establish submission or approval','2026-10-20'),
     source('../../media_design/00-course/notes.md','User-supplied 2026-10-20 lesson notes: oral expectations, consistent formatting, retrospective revisions, late-work advice, approximate feedback cadence, pending group allocation and user-confirmed group name chai; no change to written assessment weights or deadlines','2026-10-20'),
