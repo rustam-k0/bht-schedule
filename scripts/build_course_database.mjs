@@ -14,16 +14,22 @@ const mailSources=uids=>uids.map(uid=>{
 const enrichment={
  'Software Engineering II':{
   1:{
-   scope:'A15 assignment shown in the existing track-1 Moodle source; WiSe 2026/27',
-   deadlines:[{date:'2026-10-23',label:'A15 setup — due at 23:59 (Europe/Berlin)',mandatory:true}],
+   scope:'Track-1 Moodle assignments A15 and C1/C2; WiSe 2026/27',
+   deadlines:[
+    {date:'2026-10-23',label:'A15 setup — due at 23:59 (Europe/Berlin)',mandatory:true},
+    {date:'2026-11-27',label:'C1/C2 database design and build — due at 23:00 (Europe/Berlin)',mandatory:true},
+   ],
    keyFacts:[
     'A15 opened on 2026-10-07. A1–A5 cover laptop, terminal, Java, Git and VS Code setup; 3 points each, 15 total.',
     'Skip Python parts for this course.',
     'Show each validation in the exercise class and record acceptance in the completion list. Moodle or email submissions are not accepted.',
+    'C1 covers building databases with Docker; C2 concerns the FREERIDER_DB reservation database. The supplied db-build branch has only a demo_DB example and its C2 instructions say “to follow”.',
    ],
    sources:[
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/a15-setup.png','Moodle Aufgabe A15: opening, deadline, points, Java-only scope and acceptance rules'),
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/README.md','Assignment overview A1–A5; repository revision 6804b02f2626c39ab0e87514219bb6c4b77a299a','2026-10-07'),
+    source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png','Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1','2026-11-13'),
+    source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/starter/db-freerider/README-C2.md','db-build branch, commit 1005c5db: FREERIDER_DB task description to follow','2026-11-13'),
    ],
   },
  },
@@ -356,6 +362,13 @@ const tasks=emailImport.tasks.map(({subjectName,uids,...task})=>{
  const subject=subjects.find(subject=>subject.name===subjectName)
  if(!subject)throw new Error(`Unknown homework subject: ${subjectName}`)
  return {...task,subject:subject.moduleId,sources:mailSources(uids)}
+})
+tasks.push({
+ id:'se2-c1-c2-2026-11-27',track:'1',title:'C1/C2: Design and build the database',
+ type:'задачи',date:'2026-11-27',time:'23:00',priority:'средний',submitted:false,
+ notes:'C1: Docker and database practice. C2: FREERIDER_DB for vehicle reservations; detailed C2 brief is not yet present in the supplied db-build branch. Submission status is unconfirmed.',
+ url:null,subject:subjects.find(subject=>subject.name==='Software Engineering II').moduleId,
+ sources:[source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png','Moodle C1/C2 assignment, opened 2026-11-13 and due 2026-11-27 at 23:00','2026-11-13')],
 })
 fs.writeFileSync(new URL('../public/data/homework.json',import.meta.url),JSON.stringify({schemaVersion:1,term:schedule.term,generatedAt:database.generatedAt,tasks},null,2)+'\n')
 const planning=structuredClone(emailImport.personalPlanning)

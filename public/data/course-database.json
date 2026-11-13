@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "term": "Wintersemester 2026/27",
-  "generatedAt": "2026-11-06T17:28:13.855Z",
+  "generatedAt": "2026-11-13T12:20:25.783Z",
   "description": "Subject and track details for Medieninformatik B.Sc., winter term 2026/27. Teacher rules take priority over handbook rules only for the stated track.",
   "coverage": {
     "subjects": 9,
@@ -1666,18 +1666,24 @@
           ],
           "detailStatus": "enriched",
           "details": {
-            "scope": "A15 assignment shown in the existing track-1 Moodle source; WiSe 2026/27",
+            "scope": "Track-1 Moodle assignments A15 and C1/C2; WiSe 2026/27",
             "deadlines": [
               {
                 "date": "2026-10-23",
                 "label": "A15 setup — due at 23:59 (Europe/Berlin)",
+                "mandatory": true
+              },
+              {
+                "date": "2026-11-27",
+                "label": "C1/C2 database design and build — due at 23:00 (Europe/Berlin)",
                 "mandatory": true
               }
             ],
             "keyFacts": [
               "A15 opened on 2026-10-07. A1–A5 cover laptop, terminal, Java, Git and VS Code setup; 3 points each, 15 total.",
               "Skip Python parts for this course.",
-              "Show each validation in the exercise class and record acceptance in the completion list. Moodle or email submissions are not accepted."
+              "Show each validation in the exercise class and record acceptance in the completion list. Moodle or email submissions are not accepted.",
+              "C1 covers building databases with Docker; C2 concerns the FREERIDER_DB reservation database. The supplied db-build branch has only a demo_DB example and its C2 instructions say “to follow”."
             ],
             "sources": [
               {
@@ -1688,6 +1694,16 @@
                 "file": "../../swe_2/01-intro/seminars/homework-1-a15/technical/README.md",
                 "scope": "Assignment overview A1–A5; repository revision 6804b02f2626c39ab0e87514219bb6c4b77a299a",
                 "updatedAt": "2026-10-07"
+              },
+              {
+                "file": "../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png",
+                "scope": "Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1",
+                "updatedAt": "2026-11-13"
+              },
+              {
+                "file": "../../swe_2/03-database-design/seminars/homework-3-c1-c2/starter/db-freerider/README-C2.md",
+                "scope": "db-build branch, commit 1005c5db: FREERIDER_DB task description to follow",
+                "updatedAt": "2026-11-13"
               }
             ]
           }
