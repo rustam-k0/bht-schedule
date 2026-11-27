@@ -1696,12 +1696,12 @@
                 "updatedAt": "2026-10-07"
               },
               {
-                "file": "../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png",
+                "file": "../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png",
                 "scope": "Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1",
                 "updatedAt": "2026-11-13"
               },
               {
-                "file": "../../swe_2/03-database-design/seminars/homework-3-c1-c2/starter/db-freerider/README-C2.md",
+                "file": "../../swe_2/03-database-design/source-extracts/c1-c2/technical/source-c2-placeholder.md",
                 "scope": "db-build branch, commit 1005c5db: FREERIDER_DB task description to follow",
                 "updatedAt": "2026-11-13"
               }

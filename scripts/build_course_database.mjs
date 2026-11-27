@@ -28,8 +28,8 @@ const enrichment={
    sources:[
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/a15-setup.png','Moodle Aufgabe A15: opening, deadline, points, Java-only scope and acceptance rules'),
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/README.md','Assignment overview A1–A5; repository revision 6804b02f2626c39ab0e87514219bb6c4b77a299a','2026-10-07'),
-    source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png','Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1','2026-11-13'),
-    source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/starter/db-freerider/README-C2.md','db-build branch, commit 1005c5db: FREERIDER_DB task description to follow','2026-11-13'),
+    source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png','Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1','2026-11-13'),
+    source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/source-c2-placeholder.md','db-build branch, commit 1005c5db: FREERIDER_DB task description to follow','2026-11-13'),
    ],
   },
  },
@@ -368,7 +368,7 @@ tasks.push({
  type:'задачи',date:'2026-11-27',time:'23:00',priority:'средний',submitted:false,
  notes:'C1: Docker and database practice. C2: FREERIDER_DB for vehicle reservations; detailed C2 brief is not yet present in the supplied db-build branch. Submission status is unconfirmed.',
  url:null,subject:subjects.find(subject=>subject.name==='Software Engineering II').moduleId,
- sources:[source('../../swe_2/03-database-design/seminars/homework-3-c1-c2/technical/assignment.png','Moodle C1/C2 assignment, opened 2026-11-13 and due 2026-11-27 at 23:00','2026-11-13')],
+ sources:[source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png','Moodle C1/C2 assignment, opened 2026-11-13 and due 2026-11-27 at 23:00','2026-11-13')],
 })
 fs.writeFileSync(new URL('../public/data/homework.json',import.meta.url),JSON.stringify({schemaVersion:1,term:schedule.term,generatedAt:database.generatedAt,tasks},null,2)+'\n')
 const planning=structuredClone(emailImport.personalPlanning)
