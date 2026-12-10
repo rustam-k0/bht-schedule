@@ -490,7 +490,7 @@
             ],
             "sources": [
               {
-                "file": "../../media_design/05-digital-layout/seminars/u04a/assignment.pdf",
+                "file": "../../media_design/05-digital-layout/seminars/u04a/u04a-paper-prototype-assignment.pdf",
                 "scope": "pp. 1–3: eight paper screens excluding login/register, test before Figma, documentation, conflicting SoSe26 filename, no submission or grade; countdown only",
                 "updatedAt": "2026-11-06"
               },
@@ -525,7 +525,7 @@
                 "updatedAt": "2026-10-20"
               },
               {
-                "file": "../../media_design/00-course/notes.md",
+                "file": "../../media_design/00-course/course-expectations-and-organization-notes.md",
                 "scope": "User-supplied 2026-10-20 lesson notes: oral expectations, consistent formatting, retrospective revisions, late-work advice, approximate feedback cadence, pending group allocation and user-confirmed group name chai; no change to written assessment weights or deadlines",
                 "updatedAt": "2026-10-20"
               },
@@ -565,17 +565,17 @@
                 "updatedAt": "2026-10-20"
               },
               {
-                "file": "../../media_design/02-research-analysis/seminars/u01/assignment.pdf",
+                "file": "../../media_design/02-research-analysis/seminars/u01/u01-research-analysis-assignment.pdf",
                 "scope": "pp. 1–2: research requirements, explicit deadline, late ungraded submission",
                 "updatedAt": "2026-10-20"
               },
               {
-                "file": "../../media_design/03-idea-concept/seminars/u02/assignment.pdf",
+                "file": "../../media_design/03-idea-concept/seminars/u02/u02-app-concept-personas-assignment.pdf",
                 "scope": "pp. 1–3: team concept, three personas and relative countdown; no submission",
                 "updatedAt": "2026-10-20"
               },
               {
-                "file": "../../media_design/04-information-architecture/seminars/u03/assignment.pdf",
+                "file": "../../media_design/04-information-architecture/seminars/u03/u03-information-architecture-assignment.pdf",
                 "scope": "pp. 1–2: information architecture requirements, relative countdown; no submission",
                 "updatedAt": "2026-10-20"
               },
@@ -1696,7 +1696,7 @@
                 "updatedAt": "2026-10-07"
               },
               {
-                "file": "../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png",
+                "file": "../../swe_2/03-database-design/source-extracts/c1-c2/technical/c1-c2-database-design-assignment-page.png",
                 "scope": "Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1",
                 "updatedAt": "2026-11-13"
               },

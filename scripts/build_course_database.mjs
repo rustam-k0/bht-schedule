@@ -28,7 +28,7 @@ const enrichment={
    sources:[
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/a15-setup.png','Moodle Aufgabe A15: opening, deadline, points, Java-only scope and acceptance rules'),
     source('../../swe_2/01-intro/seminars/homework-1-a15/technical/README.md','Assignment overview A1–A5; repository revision 6804b02f2626c39ab0e87514219bb6c4b77a299a','2026-10-07'),
-    source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png','Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1','2026-11-13'),
+    source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/c1-c2-database-design-assignment-page.png','Moodle C1/C2 assignment: scope, opening 2026-11-13, deadline 2026-11-27 at 23:00, Zug 1','2026-11-13'),
     source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/source-c2-placeholder.md','db-build branch, commit 1005c5db: FREERIDER_DB task description to follow','2026-11-13'),
    ],
   },
@@ -100,14 +100,14 @@ const enrichment={
     'At the lesson, group allocation was pending, with an update expected on the evening of 20 October or morning of 21 October. The team prefers the earliest exercise group after the seminar; this is not a confirmed allocation.',
    ],
    sources:[
-    source('../../media_design/05-digital-layout/seminars/u04a/assignment.pdf','pp. 1–3: eight paper screens excluding login/register, test before Figma, documentation, conflicting SoSe26 filename, no submission or grade; countdown only','2026-11-06'),
+    source('../../media_design/05-digital-layout/seminars/u04a/u04a-paper-prototype-assignment.pdf','pp. 1–3: eight paper screens excluding login/register, test before Figma, documentation, conflicting SoSe26 filename, no submission or grade; countdown only','2026-11-06'),
     source('../../media_design/05-digital-layout/lectures/sketches-wireframes.pdf','pp. 26–28: U02/U03 revision option after feedback, V2 filenames; U04A planned 9 November, U04B 16 November, no time specified','2026-11-06'),
     source('../../media_design/01-mobile-interfaces/seminars/presentation-upload-2026-11-06.pdf','pp. 1–2: Monday 22:00 PDF upload, required fields and MD_WS2627_01_Mobile_Interfaces.pdf naming; no submission or grade','2026-11-06'),
     source('../../media_design/00-course/moodle-course-overview-2026-11-06.pdf','pp. 1–4: 6–7 minutes each, Mobile Interfaces team and 17 November date, Monday 22:00 upload','2026-11-06'),
     source('../../media_design/source-extracts/import-2026-11-06/feedback-2026-10-27.json','Student reconstruction of oral feedback, not verified original audio or written rules: U02/U03 extension reported as 6 November 18:00','2026-11-06'),
     source('../../media_design/03-idea-concept/seminars/u02/sources/bht-together-concept.pptx','Student-authored U02, slides 1–11: app and group names, idea, personas, functions and USP; import does not establish submission or approval','2026-10-20'),
     source('../../media_design/04-information-architecture/seminars/u03/sources/bht-together-information-architecture.pptx','Student-authored U03, slides 1–4: concept and four-area information architecture; import does not establish submission or approval','2026-10-20'),
-    source('../../media_design/00-course/notes.md','User-supplied 2026-10-20 lesson notes: oral expectations, consistent formatting, retrospective revisions, late-work advice, approximate feedback cadence, pending group allocation and user-confirmed group name chai; no change to written assessment weights or deadlines','2026-10-20'),
+    source('../../media_design/00-course/course-expectations-and-organization-notes.md','User-supplied 2026-10-20 lesson notes: oral expectations, consistent formatting, retrospective revisions, late-work advice, approximate feedback cadence, pending group allocation and user-confirmed group name chai; no change to written assessment weights or deadlines','2026-10-20'),
     source('../../media_design/00-course/introduction.pdf','Zahn Zug 1: pp. 4, 6, 9–18; assessment, project, provisional plan and conflicting dates','2026-10-20'),
     source('../../media_design/00-course/exercise-welcome.pdf','p. 1: Zug 1 second parallel group, rooms, times and communication','2026-10-20'),
     source('../../media_design/00-course/presentation-groups.pdf','p. 1: group deadline and advance presentation-PDF upload by Monday 19:00','2026-10-20'),
@@ -115,9 +115,9 @@ const enrichment={
     source('../../media_design/00-course/project-groups.pdf','p. 1: individual U01, team work from U02, contradictory weekday/date','2026-10-20'),
     source('../../media_design/00-course/participation-confirmation.pdf','p. 1: 20 October 20:00 deadline and personal submission snapshot','2026-10-20'),
     source('../../media_design/00-course/figma-education.pdf','pp. 1–2: account and screenshot-proof instructions; relative countdown only','2026-10-20'),
-    source('../../media_design/02-research-analysis/seminars/u01/assignment.pdf','pp. 1–2: research requirements, explicit deadline, late ungraded submission','2026-10-20'),
-    source('../../media_design/03-idea-concept/seminars/u02/assignment.pdf','pp. 1–3: team concept, three personas and relative countdown; no submission','2026-10-20'),
-    source('../../media_design/04-information-architecture/seminars/u03/assignment.pdf','pp. 1–2: information architecture requirements, relative countdown; no submission','2026-10-20'),
+    source('../../media_design/02-research-analysis/seminars/u01/u01-research-analysis-assignment.pdf','pp. 1–2: research requirements, explicit deadline, late ungraded submission','2026-10-20'),
+    source('../../media_design/03-idea-concept/seminars/u02/u02-app-concept-personas-assignment.pdf','pp. 1–3: team concept, three personas and relative countdown; no submission','2026-10-20'),
+    source('../../media_design/04-information-architecture/seminars/u03/u03-information-architecture-assignment.pdf','pp. 1–2: information architecture requirements, relative countdown; no submission','2026-10-20'),
    ],
   },
   2:{
@@ -368,7 +368,7 @@ tasks.push({
  type:'задачи',date:'2026-11-27',time:'23:00',priority:'средний',submitted:false,
  notes:'C1: Docker and database practice. C2: FREERIDER_DB for vehicle reservations; detailed C2 brief is not yet present in the supplied db-build branch. Submission status is unconfirmed.',
  url:null,subject:subjects.find(subject=>subject.name==='Software Engineering II').moduleId,
- sources:[source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/assignment.png','Moodle C1/C2 assignment, opened 2026-11-13 and due 2026-11-27 at 23:00','2026-11-13')],
+ sources:[source('../../swe_2/03-database-design/source-extracts/c1-c2/technical/c1-c2-database-design-assignment-page.png','Moodle C1/C2 assignment, opened 2026-11-13 and due 2026-11-27 at 23:00','2026-11-13')],
 })
 fs.writeFileSync(new URL('../public/data/homework.json',import.meta.url),JSON.stringify({schemaVersion:1,term:schedule.term,generatedAt:database.generatedAt,tasks},null,2)+'\n')
 const planning=structuredClone(emailImport.personalPlanning)
