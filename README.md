@@ -116,3 +116,12 @@ API documentation: https://docs.openmensa.org/api/v2/overview/
 Days: https://docs.openmensa.org/api/v2/days/
 Meals: https://docs.openmensa.org/api/v2/meals/
 Official source: https://www.stw.berlin/mensen/einrichtungen/berliner-hochschule-f%C3%BCr-technik/mensa-bht.html
+
+## Prüfungstrainer (`/trainer.html`)
+
+Standalone Moodle-style exam trainer, no login and no backend. Start with `npm run dev` and open `http://localhost:5173/trainer.html`.
+
+- Input: one JSON file (with or without answers); schema and an LLM prompt for PDF → JSON are shown on the start page (`src/trainer/prompt.ts`).
+- Flow: load → check/edit questions → timed attempt → Moodle-like review. Choice, short and numeric answers are graded automatically; free text, code and keyless questions are self-checked.
+- Missing points, answers or durations stay empty; the trainer never fills them in.
+- Session and attempt history are kept in the browser's localStorage. Exam JSON files live with the course materials, not in `public/`.
